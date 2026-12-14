@@ -1,0 +1,10 @@
+2026-12-12T02:41:16+08:00 INFO  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/task/pickup driver_id=MY-40217 waybill=JTMY774120338 resp=200 cost=138ms
+2026-12-12T02:41:19+08:00 INFO  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/gps/report driver_id=MY-40217 waybill=JTMY774120338 resp=200 cost=72ms
+2026-12-12T02:42:03+08:00 WARN  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/task/deliver driver_id=MY-40366 waybill=JTMY774121904 resp=409 cost=196ms
+2026-12-12T02:42:07+08:00 INFO  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/task/deliver driver_id=MY-40366 waybill=JTMY774121904 resp=200 cost=171ms
+2026-12-12T02:43:44+08:00 INFO  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/task/pickup driver_id=MY-40412 waybill=JTMY774122517 resp=200 cost=129ms
+2026-12-12T02:44:51+08:00 ERROR [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/gps/report driver_id=MY-40412 waybill=JTMY774122517 resp=504 cost=5214ms
+2026-12-12T02:45:06+08:00 INFO  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/gps/report driver_id=MY-40412 waybill=JTMY774122517 resp=200 cost=94ms
+2026-12-12T02:46:22+08:00 INFO  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/settlement/daily driver_id=MY-40217 waybill=JTMY774120338 resp=200 cost=238ms
+2026-12-12T02:47:10+08:00 WARN  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/task/deliver driver_id=MY-40533 waybill=JTMY774123106 resp=409 cost=204ms
+2026-12-12T02:48:35+08:00 INFO  [jt-driver-malaysia-agent] brand=极兔速递 module=JT-Driver-Malaysia route=/v2/task/pickup driver_id=MY-40533 waybill=JTMY774123106 resp=200 cost=151ms
